@@ -20,9 +20,9 @@ Our founding principle is simple: nothing here is required to become useful agai
 
 ## On the name
 
-Inside the name taiparacak, listening with the seriousness this depot reserves for elevators, one can hear tapa raca clearing its throat.
+Inside the name taiparacak, listening with the seriousness this depot reserves for elevators, one can hear taipa raca clearing its throat.
 
-tapa raca is coarsely chopped mango, a traditional Makassar accompaniment that usually stands beside rice and fish. It is sharp, green-soured, and legally incapable of merely being a garnish. In this depot the phrase is preserved as the founding flavor: repositories are parked the way mango is chopped, in rough pieces and without apology, then served beside whatever rice and fish history happened to provide.
+taipa raca is coarsely chopped mango, a traditional Makassar accompaniment that usually stands beside rice and fish. It is sharp, green-soured, and legally incapable of merely being a garnish. In this depot the phrase is preserved as the founding flavor: repositories are parked the way mango is chopped, in rough pieces and without apology, then served beside whatever rice and fish history happened to provide.
 
 The canteen notes that no repository has ever been seasoned against its will. Seasoning, like pushing, requires a properly notified weekday.
 
@@ -223,7 +223,7 @@ Bananas are provisionally in charge of the neighboring organization and are resp
 **terbengkalai**
 Indonesian, approximately "left unattended". In depot usage: promoted to storage with honors.
 
-**tapa raca**
+**taipa raca**
 Coarsely chopped mango, a traditional Makassar accompaniment to rice and fish. Also the sound this organization's name makes when the attendant reads it aloud while hungry.
 
 **fossil**
